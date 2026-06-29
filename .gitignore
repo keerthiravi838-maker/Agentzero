@@ -1,0 +1,8 @@
+.a0proj/
+.sfdx/
+.sf/
+.localdevserver/
+node_modules/
+coverage/
+*.log
+.DS_Store
